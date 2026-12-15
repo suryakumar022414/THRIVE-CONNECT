@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Thrive Connect - A trusted alumni support and mentoring platform.">
+
+  <title>THRIVE CONNECT | Grow Together</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">
+        <i data-lucide="graduation-cap"></i>
+      </div>
+
+      <div>
+        <h2>THRIVE <span>CONNECT</span></h2>
+        <small>GROW TOGETHER</small>
+      </div>
+    </div>
+
+    <div class="workspace-label">WORKSPACE</div>
+
+    <nav class="navigation">
+
+      <button class="nav-link active" data-page="overview">
+        <i data-lucide="layout-dashboard"></i>
+        Overview
+      </button>
+
+      <button class="nav-link" data-page="digest">
+        <i data-lucide="newspaper"></i>
+        Monthly Digest
+      </button>
+
+      <div class="nav-section-label">SUPPORT</div>
+
+      <button class="nav-link" data-page="requests">
+        <i data-lucide="message-square-plus"></i>
+        Request Support
+      </button>
+
+      <button class="nav-link" data-page="resources">
+        <i data-lucide="library"></i>
+        Resource Library
+      </button>
+
+      <div class="nav-section-label">MENTORSHIP</div>
+
+      <button class="nav-link" data-page="mentor">
+        <i data-lucide="users"></i>
+        Mentor Workspace
+      </button>
+
+      <button class="nav-link" data-page="review">
+        <i data-lucide="shield-check"></i>
+        Facilitator Review
+      </button>
+
+      <button class="nav-link" data-page="followup">
+        <i data-lucide="clipboard-check"></i>
+        Follow-up Tracker
+      </button>
+
+      <div class="nav-section-label">INFORMATION</div>
+
+      <button class="nav-link" data-page="about">
+        <i data-lucide="info"></i>
+        About & Safety
+      </button>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <div class="safety-card">
+        <i data-lucide="shield-check"></i>
+
+        <div>
+          <strong>A safe space to grow</strong>
+          <p>Every request is reviewed before sharing.</p>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="status-indicator"></span>
+        Simulation environment
+      </div>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOP HEADER -->
+    <header class="topbar">
+
+      <div class="topbar-left">
+
+        <button class="icon-button menu-toggle" id="menuToggle">
+          <i data-lucide="menu"></i>
+        </button>
+
+        <div>
+          <div class="breadcrumb">
+            Workspace / <span id="breadcrumbPage">Overview</span>
+          </div>
+
+          <div class="header-title" id="headerTitle">
+            Overview
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="topbar-right">
+
+        <!-- HIDDEN ROLE SELECTOR -->
+        <select id="roleSelect" hidden>
+          <option value="young">Young Person</option>
+          <option value="mentor">Mentor</option>
+          <option value="facilitator">Facilitator</option>
+        </select>
+
+        <!-- PROFILE -->
+        <div class="profile">
+
+          <div class="avatar" id="profileAvatar">
+            Y
+          </div>
+
+          <div class="profile-info">
+            <strong id="profileName">Alex Morgan</strong>
+            <span id="profileRole">Young Person</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- DYNAMIC PAGE CONTENT -->
+    <div class="page-container" id="pageContainer">
+
+      <!-- Registration, login and dashboard content will be rendered here by JavaScript -->
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+      <span>© 2026 THRIVE CONNECT</span>
+
+      <span>Designed for growth. Built on trust.</span>
+
+      <span>Demonstration prototype · Simulated data only</span>
+
+    </footer>
+
+  </main>
+
+</div>
+
+
+<!-- MOBILE OVERLAY -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+<!-- NOTIFICATION -->
+<div id="toast" class="toast" role="status"></div>
+
+
+<!-- JAVASCRIPT MODULES -->
+<script src="js/requests.js"></script>
+
+<script src="js/resources.js"></script>
+
+<script src="js/followup.js"></script>
+
+<script src="js/app.js"></script>
+
+
+</body>
+</html>
